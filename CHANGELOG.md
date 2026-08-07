@@ -1,3 +1,18 @@
+## 3.1.0+spm.1
+
+- **Swift Package Manager desteği.** `ios/flutter_facebook_app_links/Package.swift` eklendi.
+  Flutter SPM manifestini `<paket>/ios/<pub_paket_adı>/Package.swift` yolunda aradığı için
+  dizin adı pub paket adıyla birebir eşleşmek zorunda (flutter_tools `plugins.dart`,
+  `pluginSwiftPackageManifestPath`).
+  Bu olmadan plugin CocoaPods'a düşüyor ve FBSDKCoreKit'i pod olarak çekiyordu; aynı projede
+  SPM üzerinden facebook-ios-sdk çeken `facebook_app_events` varsa Facebook SDK'sı iki farklı
+  paket yöneticisinden linklenip build kırılıyordu.
+- ObjC köprüsü (`ios/Classes/FlutterFacebookAppLinksPlugin.h/.m` +
+  `SwiftFlutterFacebookAppLinksPlugin.swift`) kaldırıldı; Swift sınıfı artık doğrudan
+  pubspec'teki `pluginClass` adını taşıyor. Podspec de aynı kaynağı derliyor, yani SPM ve
+  CocoaPods tek implementasyonu paylaşıyor.
+- Dart API ve çalışma zamanı davranışı upstream 3.1.0 ile aynıdır.
+
 ## 3.1.0
 * Android: MinSDK 21, CompileSDK 35
 * Android Facebook SDK 18.1.3
