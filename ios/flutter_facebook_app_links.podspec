@@ -15,8 +15,8 @@ Flutter plugin for Facebook App Links SDK. Supports both Swift Package Manager a
   # SPM hedefiyle aynı kaynak: implementasyon tek yerde durur.
   s.source_files     = 'flutter_facebook_app_links/Sources/flutter_facebook_app_links/**/*.swift'
   s.dependency 'Flutter'
-  s.dependency 'FBSDKCoreKit', '~> 18.0'
+  s.dependency 'FBSDKCoreKit', '~> 19.0'
   s.swift_version    = '5.0'
 
-  s.ios.deployment_target = '12.0'
+  s.ios.deployment_target = '15.0'
 end
