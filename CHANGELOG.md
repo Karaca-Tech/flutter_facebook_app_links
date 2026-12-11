@@ -1,3 +1,12 @@
+## 3.1.0+spm.2
+
+- **Facebook SDK 19.** iOS `facebook-ios-sdk` `"19.0.0"..<"20.0.0"` (SPM) / `FBSDKCoreKit ~> 19.0`
+  (CocoaPods), Android `facebook-core` ve `facebook-applinks` `[19.0,20.0)`. `facebook_app_events`
+  0.32+ SDK 19 istiyor; iki paket aynı projede tek bir Facebook SDK sürümünde birleşmeli.
+- iOS minimum 15.0 (Facebook iOS SDK 19 gereksinimi). Xcode 26.4+ gerekir.
+- Kullanılan native API'ler (`AppLinkUtility.fetchDeferredAppLink`, `AppLinkData.fetchDeferredAppLinkData`)
+  SDK 19'da değişmedi; Dart API ve davranış aynı.
+
 ## 3.1.0+spm.1
 
 - **Swift Package Manager desteği.** `ios/flutter_facebook_app_links/Package.swift` eklendi.
